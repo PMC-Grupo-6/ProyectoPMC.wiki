@@ -1,5 +1,5 @@
-# Ideas y Posters 
-Los diagramas que se presentan son los de **contexto**, **dominio**, **componentes** y **despliegue** debido a que son los que reflejan las decisiones de arquitectura tomadas, con base en los ASR's propuestos.
+# Posters
+Los posters que se presentan son una buena base para nuestra idea de proyecto.
 
 ## Poster Antonio:
 ![posterAntonioA-1](https://user-images.githubusercontent.com/53946688/91257954-c5ba7880-e730-11ea-95eb-c743b1dcb4f2.png)
