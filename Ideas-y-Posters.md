@@ -1,13 +1,12 @@
 # Posters
 Los posters que se presentan son una buena base para nuestra idea de proyecto.
 
-## Poster Antonio:
-![posterAntonioA-1](https://user-images.githubusercontent.com/53946688/91257954-c5ba7880-e730-11ea-95eb-c743b1dcb4f2.png)
-***
-
 ## Poster Juan Diego:
 ![posterJuanD-1](https://user-images.githubusercontent.com/53946688/91257961-c9e69600-e730-11ea-8625-95d2ef5dca0e.png)
 
+## Poster Antonio:
+![posterAntonioA-1](https://user-images.githubusercontent.com/53946688/91257954-c5ba7880-e730-11ea-95eb-c743b1dcb4f2.png)
+***
 
 ## Poster Mario:
 ![posterMarioH-1](https://user-images.githubusercontent.com/53946688/91257968-cce18680-e730-11ea-902c-b63962f0292f.png)
